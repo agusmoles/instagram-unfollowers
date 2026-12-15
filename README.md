@@ -1,22 +1,19 @@
-# ⚠️⚠️DEPRECATED!⚠️⚠️
-Use [David's one](https://github.com/davidarroyo1234/InstagramUnfollowers) that he improved it a lot and this one doesn't make sense anymore
-
 # Instagram Unfollowers by Agus Moles
-Inspired on https://github.com/davidarroyo1234/InstagramUnfollowers !
 
+Inspired on https://github.com/davidarroyo1234/InstagramUnfollowers !
 
 A nifty tool that lets you see who doesn't follow you back on Instagram.  
 Browser-based and requires no downloads or installations!
 
 ## **WARNING**
 
-This version utilizes the Instagram API for better performance.  
+This version utilizes the Instagram API for better performance.
 
 ## Usage
 
 ### Steps:
 
-1.  Copy the following code from this url 
+1.  Copy the following code from this url
 
 ### https://agusmoles.github.io/instagram-unfollowers/
 
@@ -37,7 +34,6 @@ This version utilizes the Instagram API for better performance.
  <img src="./assets/results.png" alt="Results screen" />
 
 8. If you wish to un-follow any of these users, you can select 1 or more of them by clicking each user image.
-
 
 ## DEV
 

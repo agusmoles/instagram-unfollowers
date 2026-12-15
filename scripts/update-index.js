@@ -19,8 +19,9 @@ let minifiedCode = fs.readFileSync(minifiedCodePath, {
 const replaceStartIndex =
   indexData.indexOf(CODE_BLOCK_START) + CODE_BLOCK_START.length;
 const replaceEndIndex = indexData.lastIndexOf(CODE_BLOCK_END);
-minifiedCode = minifiedCode.replace(/"/g, '\\"');
-minifiedCode = minifiedCode.replace(/\\n/g, "");
+minifiedCode = JSON.stringify(minifiedCode)
+  .slice(1, -1)
+  .replace(/<\/script>/gi, "<\\/script>");
 
 const parsedReadme = replaceRange(
   indexData,

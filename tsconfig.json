@@ -1,15 +1,17 @@
 {
   "compilerOptions": {
     "jsx": "react",
-    "target": "es5",
+    "target": "es2020",
+    "module": "esnext",
+    "rootDir": "src",
     "outDir": "dist",
-    "lib": ["dom", "scripthost", "es2015"],
+    "lib": ["dom", "es2020"],
     "strictNullChecks": true,
     "noImplicitThis": true,
     "alwaysStrict": true,
     "skipLibCheck": true,
     "allowSyntheticDefaultImports": true,
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noFallthroughCasesInSwitch": true,
@@ -25,11 +27,10 @@
     "removeComments": false,
     "esModuleInterop": true,
     "sourceMap": false,
-    "baseUrl": "src/",
     "paths": {
-      "@/*": ["*"],
-      "react": ["../node_modules/preact/compat"],
-      "react-dom": ["../node_modules/preact/compat"]
+      "@/*": ["./src/*"],
+      "react": ["./node_modules/preact/compat"],
+      "react-dom": ["./node_modules/preact/compat"]
     }
   },
   "include": ["./src/**/*"]

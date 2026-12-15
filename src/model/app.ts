@@ -1,11 +1,7 @@
 import { Node } from "./user";
 
 export type ScanningFilter =
-  | "followers"
-  | "nonFollowers"
-  | "newNonFollowers"
-  | "verified"
-  | "private";
+  "followers" | "nonFollowers" | "newNonFollowers" | "verified" | "private";
 
 interface UnfollowLogEntry {
   readonly user: Node;

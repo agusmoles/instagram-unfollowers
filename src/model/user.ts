@@ -1,13 +1,3 @@
-export interface User {
-  readonly count: number;
-  readonly page_info: PageInfo;
-  readonly edges: Edge[];
-}
-
-export interface Edge {
-  readonly node: Node;
-}
-
 export interface Node {
   readonly id: string;
   readonly username: string;
@@ -18,7 +8,7 @@ export interface Node {
   readonly followed_by_viewer: boolean;
   readonly follows_viewer: boolean;
   readonly requested_by_viewer: boolean;
-  readonly reel: Reel;
+  readonly reel?: Reel;
 }
 
 export interface Reel {
@@ -39,9 +29,4 @@ export interface Owner {
 
 export enum Typename {
   GraphUser = "GraphUser",
-}
-
-export interface PageInfo {
-  readonly has_next_page: boolean;
-  readonly end_cursor: string;
 }
